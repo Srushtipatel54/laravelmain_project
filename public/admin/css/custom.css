@@ -1,0 +1,31 @@
+.topbar {background-image: url('../../images/Header bg.png');  background-size: cover;  background-repeat: no-repeat;height: 50px;  }
+.left-menu-bottom{background-image: url('../../images/menubg.png');  background-size: cover;  height: 100%;}
+.left-menu-top{background-image: url('../../images/User id bg.png'); min-height: 165px;}
+.date-select {margin-top: 30px;}
+.report-box .card-body{padding: 15px;}
+.report-box .card {border-radius: 15px;  min-height:140px;}
+.report-box .card h5{text-align: center;margin-bottom: 0;}
+.report-box .card hr{ margin: 10px 0;}
+.date-select, .school-report form{font-size:16px;}
+.date-select .form-control, .school-report .form-control {min-height: 30px;font-size: 16px;padding: 0;border: 1px solid #f58937;}
+.date-select #btn, .school-report #btn {background-color:#f58937;color:#fff;}
+.footer {background: #dcdcdc;  }
+.sidebar-footer a {  width: 100%;  float: left; text-align: right;  }
+.footer {  padding: 13px 15px;  position: fixed;}
+.footer span{font-size: 16px;}
+.sidebar-footer {background-image: url('../../images/menubg.png');  background-size: cover;}
+.sidebar-footer a {color: #fff;}
+.left-sidebar{padding-top: 50px;}
+.topbar .top-navbar {  min-height: 50px;  padding: 0px 15px 0 0; height: 50px; }
+.topbar .navbar-header{background: none;}
+.hide-menu{color: #FFF;padding-left: 20px;}
+.sidebar-nav .has-arrow::after { border-color: #fff;}
+.sidebar-nav > ul > li.active > a, .sidebar-nav > ul > li.active:hover > a { background: tan; !important; }
+.left-upper{color: #fff;}
+.hr-color{background-color:#f58937;}
+.page-wrapper{background:  #f5f4eb !important;}
+.top-report, .school-report {background: #eef5f9;margin-bottom: 30px;}
+.school-report, .report-box{padding: 10px 20px;}
+.school-report select{border: 1px solid #f58937;}
+.school-report label b{color:#f58937;}
+.school-report .date-range{  float: right;  width: 68%; margin-top: 10px; }

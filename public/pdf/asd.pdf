@@ -1,0 +1,35 @@
+<a class="btn btn-blue-alt" id="sop_content"
+
+
+href="{{URL('/admin/sopcontent/create/'.$id)}}">
+							
+<span class="btn btn-primary">
+	ADD
+ </span>
+</a>
+
+
+<script type="text/javascript">
+function checkvalue(val)
+if(val==="content")
+document.getElementById('abc').style.display='block';
+elseif(val==="file")
+document.getElementById('cdf').style.display='block'; 
+										
+}
+			</script>	
+
+<div class="form-body">
+                                       	<div class="col-md-12">
+                                            <div class="form-group">
+                                                <label class="control-label">Annatures Type</label>
+                                               <select id = "anxtype" name = "anxtype">
+												<option value = "">choose</option>												
+												<option value="content">Content</option>												
+												<option value="file" >File</option>
+											   </select>
+                                            </div>
+                                        </div>
+									</div>		
+$(".content").append('<input type="file" class="form-control" id = "pdf" name="pdf" value="{{ old('pdf')}}"  placeholder="Pdf" required>'); 
+{{$annaxtures['pdf'] }}              								
